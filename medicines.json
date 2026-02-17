@@ -1,0 +1,94 @@
+{
+  "medicines": [
+    {
+      "id": "crocin",
+      "brand_name": "Crocin Advance",
+      "generic_name": "Paracetamol",
+      "uses": "Fever and mild to moderate pain relief.",
+      "side_effects": "Rarely skin rash or stomach upset.",
+      "verified_batches": ["CR1001", "CR1002", "CR1003"],
+      "is_schedule_h1": false
+    },
+    {
+      "id": "combiflam",
+      "brand_name": "Combiflam",
+      "generic_name": "Ibuprofen & Paracetamol",
+      "uses": "Headache, muscle pain, and fever.",
+      "side_effects": "Heartburn, nausea, and indigestion.",
+      "verified_batches": ["CB2021", "CB2022"],
+      "is_schedule_h1": false
+    },
+    {
+      "id": "augmentin",
+      "brand_name": "Augmentin 625 Duo",
+      "generic_name": "Amoxicillin & Potassium Clavulanate",
+      "uses": "Bacterial infections of lungs, ears, and skin.",
+      "side_effects": "Diarrhea, nausea, and skin rash.",
+      "verified_batches": ["BN12345", "BN67890"],
+      "is_schedule_h1": true
+    },
+    {
+      "id": "pantocid",
+      "brand_name": "Pantocid 40",
+      "generic_name": "Pantoprazole",
+      "uses": "Acid reflux, heartburn, and GERD.",
+      "side_effects": "Headache, dizziness, and flatulence.",
+      "verified_batches": ["PT9988", "PT7766"],
+      "is_schedule_h1": false
+    },
+    {
+      "id": "vicks",
+      "brand_name": "Vicks Action 500",
+      "generic_name": "Paracetamol, Phenylephrine & Caffeine",
+      "uses": "Relief from common cold symptoms and headache.",
+      "side_effects": "Insomnia, restlessness, and palpitations.",
+      "verified_batches": ["VK5001", "VK5002"],
+      "is_schedule_h1": false
+    },
+    {
+      "id": "aspirin",
+      "brand_name": "Ecosprin 75",
+      "generic_name": "Aspirin",
+      "uses": "Blood thinner to prevent heart attacks and strokes.",
+      "side_effects": "Increased bleeding, stomach upset.",
+      "verified_batches": ["AS1122", "AS3344"],
+      "is_schedule_h1": false
+    },
+    {
+      "id": "warfarin",
+      "brand_name": "Uniwarfin",
+      "generic_name": "Warfarin",
+      "uses": "Treatment and prevention of blood clots.",
+      "side_effects": "Severe bleeding, easy bruising.",
+      "verified_batches": ["WF9900"],
+      "is_schedule_h1": true
+    },
+    {
+      "id": "digene",
+      "brand_name": "Digene Mint",
+      "generic_name": "Magnesium hydroxide & Simethicone",
+      "uses": "Indigestion, acidity, and gas.",
+      "side_effects": "Constipation or diarrhea.",
+      "verified_batches": ["DG7788", "DG9900"],
+      "is_schedule_h1": false
+    },
+    {
+      "id": "limcee",
+      "brand_name": "Limcee 500",
+      "generic_name": "Vitamin C (Ascorbic Acid)",
+      "uses": "Vitamin C deficiency and immunity boost.",
+      "side_effects": "Nausea or stomach cramps if taken in excess.",
+      "verified_batches": ["LM4455", "LM6677"],
+      "is_schedule_h1": false
+    },
+    {
+      "id": "azithral",
+      "brand_name": "Azithral 500",
+      "generic_name": "Azithromycin",
+      "uses": "Bacterial infections such as throat and sinus infections.",
+      "side_effects": "Vomiting, stomach pain, and diarrhea.",
+      "verified_batches": ["AZ123", "AZ456"],
+      "is_schedule_h1": true
+    }
+  ]
+}
